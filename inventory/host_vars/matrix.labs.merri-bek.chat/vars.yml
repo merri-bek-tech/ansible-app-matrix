@@ -62,7 +62,7 @@ devture_postgres_connection_password: 'labs-postgres'
 #
 # matrix_coturn_turn_external_ip_address: ''
 
-matrix_client_element_enabled: false
+matrix_client_element_enabled: true
 
 #### SYNAPSE ####
 
